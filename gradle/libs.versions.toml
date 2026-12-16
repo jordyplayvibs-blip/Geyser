@@ -26,9 +26,11 @@ bouncycastle-prov = "1.85.2"
 minecraftauth = "5.0.0"
 mcprotocollib = "26.4-20261215.224121-15"
 adventure = "5.2.0"
+cloudburst-nbt = "3.1.0.Final"
 junit = "6.0.0"
 checkerframework = "3.19.0"
 jetbrains-annotations = "24.0.0"
+jspecify = "1.0.0"
 log4j = "2.20.0"
 jline = "3.21.0"
 terminalconsoleappender = "1.2.0"
@@ -70,6 +72,9 @@ runvelocityversion = "3.5.0-SNAPSHOT"
 
 [libraries]
 base-api = { group = "org.geysermc.api", name = "base-api", version.ref = "base-api" }
+adventure-api = { group = "net.kyori", name = "adventure-api", version.ref = "adventure" }
+cloudburst-nbt = { group = "org.cloudburstmc", name = "nbt", version.ref = "cloudburst-nbt" }
+jspecify = { group = "org.jspecify", name = "jspecify", version.ref = "jspecify" }
 cumulus = { group = "org.geysermc.cumulus", name = "cumulus", version.ref = "cumulus" }
 events = { group = "org.geysermc.event", name = "events", version.ref = "events" }
 

@@ -48,9 +48,9 @@ dependencies {
     api(libs.mcprotocollib) {
         exclude("io.netty", "netty-all")
         exclude("net.raphimc", "MinecraftAuth")
-        // The corresponding serializer sources are bundled in core because the published artifact is unavailable.
         exclude("org.geysermc.mcprotocollib", "text-serializer-nbt")
     }
+    api(projects.textSerializerNbt)
 
     implementation(libs.raknet) {
         exclude("io.netty", "*")
