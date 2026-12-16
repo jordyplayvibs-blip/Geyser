@@ -10,6 +10,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: copilot/java-26.4
           submodules: recursive
 
       - name: Setup Java
